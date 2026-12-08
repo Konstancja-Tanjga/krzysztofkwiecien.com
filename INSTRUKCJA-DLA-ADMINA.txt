@@ -1,0 +1,61 @@
+NOWA STRONA krzysztofkwiecien.com: INSTRUKCJA WGRANIA
+=====================================================
+
+Co to jest
+----------
+Gotowa strona statyczna: HTML, CSS i JavaScript. Nie ma w niej PHP ani bazy danych, więc nie trzeba niczego budować.
+Zastępuje obecnego WordPressa na hostingu MyDevil (DNS: dns1/dns2.mydevil.net).
+
+Rezerwacja rozmów działa przez Calendly (osadzony widżet), dlatego strona nie wysyła żadnych formularzy na serwer.
+Czcionki są na serwerze (assets/fonts), strona nie łączy się z Google Fonts.
+
+
+Zawartość folderu "strona"
+----------------
+  index.html                       strona główna
+  polityka-prywatnosci/index.html  polityka prywatności (treść przeniesiona z obecnej strony)
+  assets/                          style, skrypt, zdjęcia, czcionki
+  .htaccess                        przekierowania starych adresów (plik ukryty, zaczyna się od kropki)
+
+
+Kroki
+-----
+1. KOPIA. Zrób pełną kopię obecnej strony: pliki z katalogu public_html domeny i bazę danych WordPressa.
+   Dzięki temu da się wrócić do starej wersji w kilka minut.
+
+2. WYCZYŚĆ katalog public_html domeny krzysztofkwiecien.com (dla www też, jeśli to osobny katalog),
+   albo przenieś stare pliki do podkatalogu poza public_html.
+
+3. WGRAJ zawartość folderu "strona" (a nie sam folder) do public_html, tak żeby index.html leżał bezpośrednio w public_html.
+   Upewnij się, że wgrał się też ukryty plik .htaccess.
+
+4. TYP STRONY w panelu MyDevil: jeśli strona jest ustawiona jako "php", może tak zostać, bo obsługuje .htaccess.
+   Gdyby przekierowania nie działały, przestaw typ strony na obsługujący .htaccess albo ustaw je w panelu
+   według tabeli poniżej.
+
+5. NIE ZMIENIAJ DNS ani poczty. Rekordy MX (mail76.mydevil.net) zostają bez zmian.
+
+6. SPRAWDŹ po wgraniu:
+   - https://krzysztofkwiecien.com: strona się otwiera i certyfikat SSL działa
+   - https://www.krzysztofkwiecien.com: działa albo przekierowuje na wersję bez www
+   - https://krzysztofkwiecien.com/polityka-prywatnosci/: otwiera się polityka
+   - przekierowania (poniżej)
+   - przycisk "Umów rozmowę": po wybraniu tematu wczytuje się kalendarz Calendly
+
+
+Przekierowania (w .htaccess)
+----------------------------
+  /o-mnie/               ->  /#o-mnie    (301)
+  /dla-twojego-biznesu/  ->  /#z-czym    (301)
+  /kontakt/              ->  /#kontakt   (301)
+  /blog/, /jak-przyciagnac-talenty-w-2025-roku/, /test-1/ do /test-5/, /tag/..., /author/...
+                         ->  /           (301; blog z szablonu, bez prawdziwych treści)
+  /en/...                ->  /           (302, tymczasowo, do czasu wersji angielskiej)
+
+
+Po wgraniu (opcjonalnie)
+------------------------
+- Jeśli strona jest w Google Search Console, zgłoś ponownie stronę główną do indeksowania.
+- Stare adresy /wp-admin, /wp-json itp. przestaną działać i tak ma być.
+
+Pytania o samą stronę (treść, wygląd, działanie): Konstancja.

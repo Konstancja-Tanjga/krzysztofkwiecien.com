@@ -1,0 +1,28 @@
+# krzysztofkwiecien.com: statyczna strona (zastępuje WordPress)
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Stare podstrony WordPressa -> sekcje nowej strony (301 = na stałe, Google przenosi pozycję)
+RewriteRule ^o-mnie/?$              /#o-mnie   [R=301,NE,L]
+RewriteRule ^dla-twojego-biznesu/?$ /#z-czym   [R=301,NE,L]
+RewriteRule ^kontakt/?$             /#kontakt  [R=301,NE,L]
+
+# Blog z szablonu agencji (tylko tekst Lorem ipsum i strony testowe) -> strona główna
+RewriteRule ^blog/?$                                /  [R=301,L]
+RewriteRule ^jak-przyciagnac-talenty-w-2025-roku/?$ /  [R=301,L]
+RewriteRule ^test-[1-5]/?$                          /  [R=301,L]
+RewriteRule ^(tag|author)(/.*)?$                    /  [R=301,L]
+
+# Wersja angielska jeszcze nie istnieje: tymczasowo (302) na stronę główną
+RewriteRule ^en(/.*)?$              /          [R=302,L]
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType text/css "access plus 1 week"
+ExpiresByType application/javascript "access plus 1 week"
+</IfModule>

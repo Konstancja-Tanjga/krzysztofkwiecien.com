@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brand Krzysztof Kwiecień</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=20261208b">
+<style>
+  .bg-head { padding-block: clamp(64px, 9vw, 120px) clamp(48px, 6vw, 80px); }
+  .bg-head h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); font-weight: 300; letter-spacing: -0.04em; margin-top: 24px; }
+  .bg-sec { padding-block: clamp(64px, 8vw, 112px); border-top: 1px solid var(--line); }
+  .bg-grid { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr); gap: clamp(32px, 6vw, 96px); }
+  .bg-grid > div:first-child p { margin-top: 16px; color: var(--ink-2); font-size: 1rem; }
+  .logo-row { display: flex; flex-wrap: wrap; gap: 24px; }
+  .logo-tile { flex: 1 1 200px; aspect-ratio: 4 / 3; display: grid; place-items: center; border: 1px solid var(--line); }
+  .logo-tile.dark { background: #23304f; border-color: #23304f; }
+  .logo-tile svg { width: 52px; height: 76px; }
+  .rules { margin-top: 24px; display: grid; gap: 10px; color: var(--ink-2); font-size: 1rem; }
+  .rules li { display: flex; gap: 14px; align-items: baseline; }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+  .sw { border: 1px solid var(--line); }
+  .sw i { display: block; height: 96px; }
+  .sw div { padding: 14px 16px 16px; display: grid; gap: 2px; font-size: .9rem; }
+  .sw b { font-weight: 500; font-size: 1rem; }
+  .sw span { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .scale { display: grid; border-top: 1px solid var(--line); }
+  .scale div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 24px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .scale small { color: var(--ink-3); font-size: .85rem; font-variant-numeric: tabular-nums; }
+  .scale p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  .kv-demo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+  .kv-demo img { aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
+  .do-dont { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; font-size: 1rem; }
+  .do-dont h3 { font-size: 1rem; margin-bottom: 12px; }
+  .do-dont ul { display: grid; gap: 8px; color: var(--ink-2); }
+  @media (max-width: 760px) { .bg-grid, .kv-demo, .do-dont { grid-template-columns: minmax(0, 1fr); } .scale div { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 86 126" aria-hidden="true"><path fill="#fff" d="M0 0h86v126H0z"/><path fill="#23304F" d="M81.26 0H0v126h86V0h-4.74Zm-7.63 5.65L28.65 38.98l-22.93-17L28.64 5.66H73.63Zm-67.97 0h13.49L5.65 15V5.65Zm0 23.33L23.9 42.5 5.66 56.01V28.98Zm0 91.37V70l67.96 50.36H5.66Zm74.68-43.07v41L5.72 63l22.92-16.99 4.76-3.52L80.34 7.71v69.57Z"/><path fill="#57CA00" d="M5.66 28.98v27.03L23.9 42.49 5.66 29Z"/></svg>
+      <span class="brand-name"><b>Krzysztof Kwiecień</b><span>System wizualny</span></span>
+    </a>
+    <a class="link" href="index.html">Wróć do strony</a>
+  </div>
+</header>
+<main>
+  <section class="wrap bg-head">
+    <div class="hero-intro"><span class="tri" aria-hidden="true"></span><span>System wizualny, wersja 1.0</span></div>
+    <h1>Spokojny granat, dużo powietrza i jeden zielony znak</h1>
+    <p class="lead" style="margin-top:24px">Cały system wyrasta z logo. Granat niesie tekst i działania, zieleń pojawia się tylko jako trójkąt ze znaku. Biała przestrzeń jest elementem marki, a nie pustym miejscem.</p>
+  </section>
+
+  <section class="wrap bg-sec">
+    <div class="bg-grid">
+      <div><h2>Logo</h2><p>Znak zawsze w lewym górnym rogu, nigdy wyśrodkowany. Pole ochronne równe szerokości trójkąta.</p></div>
+      <div>
+        <div class="logo-row">
+          <div class="logo-tile"><svg viewBox="0 0 86 126" aria-hidden="true"><path fill="#fff" d="M0 0h86v126H0z"/><path fill="#23304F" d="M81.26 0H0v126h86V0h-4.74Zm-7.63 5.65L28.65 38.98l-22.93-17L28.64 5.66H73.63Zm-67.97 0h13.49L5.65 15V5.65Zm0 23.33L23.9 42.5 5.66 56.01V28.98Zm0 91.37V70l67.96 50.36H5.66Zm74.68-43.07v41L5.72 63l22.92-16.99 4.76-3.52L80.34 7.71v69.57Z"/><path fill="#57CA00" d="M5.66 28.98v27.03L23.9 42.49 5.66 29Z"/></svg></div>
+          <div class="logo-tile dark"><svg viewBox="0 0 86 126" aria-hidden="true"><path fill="#fff" d="M0 0h86v126H0z"/><path fill="#23304F" d="M81.26 0H0v126h86V0h-4.74Zm-7.63 5.65L28.65 38.98l-22.93-17L28.64 5.66H73.63Zm-67.97 0h13.49L5.65 15V5.65Zm0 23.33L23.9 42.5 5.66 56.01V28.98Zm0 91.37V70l67.96 50.36H5.66Zm74.68-43.07v41L5.72 63l22.92-16.99 4.76-3.52L80.34 7.71v69.57Z"/><path fill="#57CA00" d="M5.66 28.98v27.03L23.9 42.49 5.66 29Z"/></svg></div>
+        </div>
+        <ul class="rules">
+          <li><span class="tri" aria-hidden="true"></span>Minimalna wysokość znaku: 32 px na ekranie, 12 mm w druku.</li>
+          <li><span class="tri" aria-hidden="true"></span>Obok znaku: imię i nazwisko (500) oraz rola (400, kolor drugorzędny).</li>
+          <li><span class="tri" aria-hidden="true"></span>Nie zmieniamy kolorów znaku, nie obracamy go i nie dodajemy cieni.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap bg-sec">
+    <div class="bg-grid">
+      <div><h2>Kolory</h2><p>Neutralne odcienie mają ten sam ton co granat, więc szarości nie wyglądają przypadkowo. Kontrast podany względem bieli, WCAG AA wymaga 4.5:1 dla tekstu.</p></div>
+      <div>
+        <div class="swatches">
+          <div class="sw"><i style="background:#161e33"></i><div><b>Granat 900</b><span>#161E33</span><span>hover, tekst 16.6:1</span></div></div>
+          <div class="sw"><i style="background:#23304f"></i><div><b>Granat 700</b><span>#23304F</span><span>marka, tekst, CTA 13.1:1</span></div></div>
+          <div class="sw"><i style="background:#5b6579"></i><div><b>Granat 500</b><span>#5B6579</span><span>tekst drugorzędny 5.9:1</span></div></div>
+          <div class="sw"><i style="background:#646e82"></i><div><b>Granat 400</b><span>#646E82</span><span>podpisy 5.1:1</span></div></div>
+          <div class="sw"><i style="background:#e4e8ef"></i><div><b>Granat 200</b><span>#E4E8EF</span><span>linie i obramowania</span></div></div>
+          <div class="sw"><i style="background:#f4f6f9"></i><div><b>Granat 50</b><span>#F4F6F9</span><span>tło sekcji</span></div></div>
+          <div class="sw"><i style="background:#ffffff"></i><div><b>Biel</b><span>#FFFFFF</span><span>tło główne</span></div></div>
+          <div class="sw"><i style="background:#57ca00"></i><div><b>Zieleń znaku</b><span>#57CA00</span><span>tylko trójkąt, nigdy tekst</span></div></div>
+        </div>
+        <div class="do-dont">
+          <div><h3>Proporcje</h3><ul><li>Biel i Granat 50: około 85% powierzchni</li><li>Granat: tekst i jeden przycisk na ekran</li><li>Zieleń: poniżej 1%, tylko znak</li></ul></div>
+          <div><h3>Czego unikamy</h3><ul><li>Zielonych przycisków, linków i teł</li><li>Gradientów i cieni pod kartami</li><li>Czystej czerni i czystej szarości</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap bg-sec">
+    <div class="bg-grid">
+      <div><h2>Typografia</h2><p>Jedna rodzina, Hanken Grotesk, z pełnym zestawem polskich znaków. Skala 1.25 od 18 px. Wielkie stopnie lekkie (300–400), wyróżnienia tylko wagą 500. Bez pogrubień 700 i bez kursywy dla emfazy.</p></div>
+      <div class="scale">
+        <div><small>Display, 80 px, 400</small><p style="font-size:clamp(2.2rem,5vw,5rem);letter-spacing:-.04em;line-height:1.05">Trudne pytania</p></div>
+        <div><small>H2, 50 px, 400</small><p style="font-size:clamp(1.8rem,3.6vw,3.1rem);letter-spacing:-.025em">Jak zaczynamy</p></div>
+        <div><small>Cytat, 34 px, 300</small><p style="font-size:clamp(1.4rem,2.5vw,2.15rem);font-weight:300;letter-spacing:-.02em">Zadawał trudne pytania</p></div>
+        <div><small>H3, 21 px, 500</small><p style="font-size:1.3rem;font-weight:500">Bezpłatna rozmowa</p></div>
+        <div><small>Lead, 21 px, 400</small><p style="font-size:1.3rem;color:var(--ink-2)">Pierwsza rozmowa trwa 45 minut</p></div>
+        <div><small>Tekst, 18 px, 400</small><p>Przyglądamy się ambicjom, osobowości i wartościom.</p></div>
+        <div><small>Podpis, 15 px, 400</small><p style="font-size:.92rem;color:var(--ink-3)">Czas polski. Przekreślone godziny są zajęte.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap bg-sec">
+    <div class="bg-grid">
+      <div><h2>Key visual</h2><p>Zdjęcie bez zaokrągleń, z zielonym trójkątem na lewej krawędzi, w tym samym miejscu i w tej samej proporcji 2:3 co w znaku. Na stronie najwyżej jeden KV na ekran.</p></div>
+      <div>
+        <div class="kv-demo">
+          <figure class="kv"><img src="assets/img/hero.jpg" alt="Przykład key visual z portretem"></figure>
+          <figure class="kv"><img src="assets/img/rozmowa.jpg" alt="Przykład key visual ze zdjęciem z rozmowy" style="object-position:35% 40%"></figure>
+        </div>
+        <ul class="rules">
+          <li><span class="tri" aria-hidden="true"></span>Fotografia: naturalne światło, chłodne tło, Krzysztof w rozmowie lub patrzący w obiektyw.</li>
+          <li><span class="tri" aria-hidden="true"></span>Bez stockowych pejzaży i bez filtrów kolorystycznych.</li>
+          <li><span class="tri" aria-hidden="true"></span>Ten sam trójkąt pełni funkcję punktora i wskaźnika aktywnego elementu.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap bg-sec">
+    <div class="bg-grid">
+      <div><h2>Przestrzeń i elementy</h2><p>Odstęp między sekcjami 96–168 px, margines boczny 20–64 px. Struktura z cienkich linii zamiast kart.</p></div>
+      <div style="display:grid;gap:24px;align-content:start">
+        <div class="hero-actions"><button class="btn" type="button">Przycisk główny</button><button class="btn btn-line" type="button">Przycisk drugorzędny</button><a class="link" href="index.html">Link tekstowy</a></div>
+        <ul class="ticks"><li><i class="tri" aria-hidden="true"></i><span>Punktor z trójkątem</span></li><li><i class="tri" aria-hidden="true"></i><span>Odstęp 14 px między pozycjami</span></li></ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap foot-bottom" style="margin-top:0"><span>© 2026 Krzysztof Kwiecień</span><a class="link" href="index.html">Strona główna</a></div></footer>
+</body>
+</html>
