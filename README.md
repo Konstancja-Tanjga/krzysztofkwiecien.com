@@ -64,11 +64,6 @@ switch.
 
 Every push to `main` can also be deployed to the Vercel preview.
 
-## Still to do
-
-- The English version, from his text.
-- Calendly in the privacy policy.
-
 ## Licence
 
 The code (HTML, CSS, and JavaScript) is under the MIT licence; see
